@@ -8,6 +8,7 @@ export interface Animal{
     species: AnimalSpecies;
     breed: string;
     ageMonth: number;
+    enclosureId: string;
     status: AnimalStatus;
     vaccienated: boolean;
     tags: string[];

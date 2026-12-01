@@ -7,6 +7,7 @@ export const MOCK_ANIMALS: Animal[] = [
         species: 'dog',
         breed: 'Немецкая овчарка',
         ageMonth: 24,
+        enclosureId: 'A-1',
         status: 'available',
         vaccienated: true,
         tags: ['охрана', 'активный', 'обучен командам']
@@ -17,6 +18,7 @@ export const MOCK_ANIMALS: Animal[] = [
         species: 'cat',
         breed: 'Метис',
         ageMonth: 9,
+        enclosureId: 'B-2',
         status: 'reserved',
         vaccienated: true,
         tags: ['ласковая', 'тихая']

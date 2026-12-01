@@ -1,1 +1,7 @@
 npm create vite@latest animal-shelter -- --template vanilla-ts
+
+cd 
+
+npm run dev
+
+
